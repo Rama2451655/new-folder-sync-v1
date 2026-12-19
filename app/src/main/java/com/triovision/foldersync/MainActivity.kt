@@ -144,7 +144,6 @@ class MainActivity : AppCompatActivity() {
         b.swSharepoint.isChecked = false
         b.swSharepoint.visibility = View.GONE
         store.broadScopes = false
-        }
         b.btnSignIn.setOnClickListener { auth.signIn(this) }
         b.btnSignOut.setOnClickListener {
             auth.signOut()
@@ -789,3 +788,4 @@ class MainActivity : AppCompatActivity() {
         b.etDupPath.setText(full)
         Toast.makeText(this, "Active subfolder: $cleanSub", Toast.LENGTH_SHORT).show()
     }
+}
